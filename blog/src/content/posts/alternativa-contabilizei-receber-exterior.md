@@ -64,6 +64,8 @@ Se você recebe de empresa do exterior e procura uma alternativa à Contabilizei
 
 Na Contabilizei, segundo o site, em 25/11/2026, a nota para o exterior está em todos os planos. No Padrão (R$ 225 por mês), ela sai "Pelo app e plataforma", ou seja, quem emite é você. No Experts (R$ 395), "Seu assessor pode emitir por você".
 
+Para ver quem faz cada passo do mês nas duas, da nota à guia, leia [Conte ou Contabilizei: o que muda no dia a dia do PJ tech](/post/conte-ou-contabilizei).
+
 Comparamos nove planos de seis contabilidades pelos próprios sites, no mesmo dia. Para comparar só o atendimento pelo WhatsApp, veja [contabilidade pelo WhatsApp para PJ de tecnologia](/post/contabilidade-pelo-whatsapp-pj-tecnologia).
 
 ## O que a Contabilizei faz para quem recebe do exterior?
