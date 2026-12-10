@@ -95,7 +95,7 @@ A tabela reúne só o que cada empresa publica no próprio site, para PJ de serv
 
 Os nomes dos planos e o que entra em cada um mudam de site para site. Compare pelo que está incluso em cada plano. Os preços são do dia da consulta: confira a página antes de contratar.
 
-Recebe do exterior e quer comparar com a Contabilizei? Veja a [alternativa à Contabilizei para quem recebe do exterior](/post/alternativa-contabilizei-receber-exterior).
+Recebe do exterior e quer comparar com a Contabilizei? Veja a [alternativa à Contabilizei para quem recebe do exterior](/post/alternativa-contabilizei-receber-exterior). Para o passo a passo do mês lado a lado, leia [Conte ou Contabilizei](/post/conte-ou-contabilizei).
 
 ## O que faz o preço da contabilidade subir?
 
